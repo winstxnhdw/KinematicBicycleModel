@@ -2466,7 +2466,7 @@ wheels = [
 [[package]]
 name = "scipath"
 version = "0.1.0"
-source = { git = "https://github.com/winstxnhdw/scipath#298e18c6873746c8c70b5a7b4bb25ae222c41c76" }
+source = { git = "https://github.com/winstxnhdw/scipath#167d8fed79af8c1042f2f951047bb93db6bf8ea1" }
 dependencies = [
     { name = "scipy", version = "1.13.1", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.10'" },
     { name = "scipy", version = "1.15.3", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version == '3.10.*'" },
